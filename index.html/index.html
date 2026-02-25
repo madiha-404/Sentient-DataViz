@@ -1,0 +1,439 @@
+<!doctype html><html lang="en" class="scroll-smooth"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentient Data | Interactive AI Training Metrics Dashboard</title>
+    <meta name="description" content="Monitor, visualize, and optimize large-scale AI model training in real-time. Interactive dashboards for loss curves, GPU utilization, and distributed metrics.">
+    <link rel="canonical" href="https://www.sentientdata.ai">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.sentientdata.ai">
+    <meta property="og:title" content="Sentient Data | Interactive AI Training Metrics Dashboard">
+    <meta property="og:description" content="Monitor, visualize, and optimize large-scale AI model training in real-time. Interactive dashboards for loss curves, GPU utilization, and distributed metrics.">
+    <meta property="og:image" content="https://www.sentientdata.ai/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.sentientdata.ai">
+    <meta property="twitter:title" content="Sentient Data | Interactive AI Training Metrics Dashboard">
+    <meta property="twitter:description" content="Monitor, visualize, and optimize large-scale AI model training in real-time. Interactive dashboards for loss curves, GPU utilization, and distributed metrics.">
+    <meta property="twitter:image" content="https://www.sentientdata.ai/twitter-image.jpg">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            900: '#0c4a6e',
+                            950: '#082f49',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-slate-950 text-slate-200 font-sans antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- Header -->
+    <header class="fixed top-0 w-full z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center gap-2">
+                    <i data-lucide="activity" class="h-6 w-6 text-brand-500"></i>
+                    <span class="text-xl font-bold text-white tracking-tight">Sentient Data</span>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#features" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Features</a>
+                    <a href="#integrations" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Integrations</a>
+                    <a href="#enterprise" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Enterprise</a>
+                    <a href="#docs" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Docs</a>
+                </nav>
+
+                <!-- CTA & Mobile Menu Button -->
+                <div class="flex items-center gap-4">
+                    <a href="#demo" class="hidden md:inline-flex items-center justify-center px-4 py-2 border border-transparent text-sm font-medium rounded-md text-white bg-brand-600 hover:bg-brand-500 transition-all shadow-lg shadow-brand-500/20">
+                        Request Demo
+                    </a>
+                    <button type="button" class="md:hidden p-2 rounded-md text-slate-400 hover:text-white hover:bg-slate-800 focus:outline-none">
+                        <span class="sr-only">Open menu</span>
+                        <i data-lucide="menu" class="h-6 w-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="pt-16"><section class="relative bg-slate-950 pt-20 pb-24 lg:pt-32 lg:pb-40 overflow-hidden">
+  <div class="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] pointer-events-none"></div>
+  <div class="container mx-auto px-4 relative z-10">
+    <div class="max-w-4xl mx-auto text-center mb-12">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-sm font-medium mb-6">
+        <span class="relative flex h-2 w-2">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2 w-2 bg-indigo-500"></span>
+        </span>
+        Live Metrics for LLMs
+      </div>
+      <h1 class="text-5xl lg:text-7xl font-bold tracking-tight text-white mb-6">
+        The Command Center for <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-cyan-400">Large-Scale AI</span>
+      </h1>
+      <p class="text-lg text-slate-400 mb-8 max-w-2xl mx-auto">
+        Visualize training dynamics instantly. Monitor loss curves, GPU saturation, and distributed node health with millisecond latency. Built for trillion-parameter runs.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="#" class="inline-flex items-center justify-center px-8 py-3.5 text-base font-semibold text-white bg-indigo-600 rounded-lg hover:bg-indigo-500 transition-all shadow-[0_0_20px_-5px_rgba(79,70,229,0.5)]">
+          Start Monitoring
+        </a>
+        <a href="#" class="inline-flex items-center justify-center px-8 py-3.5 text-base font-semibold text-slate-300 bg-slate-800/50 border border-slate-700 rounded-lg hover:bg-slate-800 transition-all hover:text-white">
+          View Live Demo
+        </a>
+      </div>
+    </div>
+    <div class="relative max-w-6xl mx-auto mt-16">
+      <div class="absolute -inset-1 bg-gradient-to-r from-indigo-500 to-cyan-500 rounded-2xl blur opacity-20"></div>
+      <div class="relative rounded-2xl bg-slate-900 border border-slate-800 shadow-2xl overflow-hidden">
+        <img data-ai="generate" data-slot="hero-dashboard-ui" data-prompt="Futuristic dark mode data dashboard interface showing real-time AI model training metrics, loss curves, GPU heatmaps, and terminal logs, high contrast neon accents" data-ar="16:9" src="https://cdn.ailandingpage.ai/landingpage_io/user-generate/5fc4cace-893f-4aa1-b6bf-3cca25c977b7/5fc4cace-893f-4aa1-b6bf-3cca25c977b7/hero/hero-dashboard-ui-be27cadf2ad44da18a4d569b6c356c42.png" alt="Sentient Data Dashboard Interface" width="1200" height="675" class="w-full h-auto object-cover" loading="eager" decoding="async" fetchpriority="auto">
+      </div>
+    </div>
+  </div>
+</section><section class="bg-slate-950 py-12 border-y border-slate-800/50">
+  <div class="container mx-auto px-4">
+    <p class="text-center text-sm font-medium text-slate-500 mb-8 uppercase tracking-wider">Trusted by research teams at</p>
+    <div class="flex flex-wrap justify-center items-center gap-x-12 gap-y-8 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+      <div class="flex items-center gap-2 text-white font-bold text-xl"><span class="w-6 h-6 bg-white rounded-sm"></span> NeuralScale</div>
+      <div class="flex items-center gap-2 text-white font-bold text-xl"><span class="w-6 h-6 bg-white rounded-full"></span> TensorFlows</div>
+      <div class="flex items-center gap-2 text-white font-bold text-xl"><span class="w-6 h-6 border-2 border-white rotate-45"></span> DeepGrid</div>
+      <div class="flex items-center gap-2 text-white font-bold text-xl"><span class="w-6 h-6 bg-gradient-to-tr from-white to-slate-400 rounded-lg"></span> HyperLayer</div>
+      <div class="flex items-center gap-2 text-white font-bold text-xl"><span class="w-6 h-6 border-b-4 border-white"></span> OpenCompute</div>
+    </div>
+  </div>
+</section><section class="bg-slate-900 py-24">
+  <div class="container mx-auto px-4">
+    <div class="max-w-3xl mx-auto text-center mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Complete Observability for Your Cluster</h2>
+      <p class="text-lg text-slate-400">Stop training in the dark. Get granular insights into every layer, node, and tensor in your distributed system.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="group relative bg-slate-950 border border-slate-800 rounded-2xl overflow-hidden hover:border-indigo-500/50 transition-colors">
+        <div class="aspect-[4/3] overflow-hidden bg-slate-900">
+           <img data-ai="generate" data-slot="feature-loss-curve" data-prompt="Detailed line graph showing AI training loss curve decreasing over time, dark mode UI, neon blue line, grid background, technical data visualization" data-ar="4:3" src="https://cdn.ailandingpage.ai/landingpage_io/user-generate/5fc4cace-893f-4aa1-b6bf-3cca25c977b7/5fc4cace-893f-4aa1-b6bf-3cca25c977b7/features/feature-loss-curve-2464a18d1aa74f2997031df2f3f67447.png" alt="Real-time Loss Tracking" width="600" height="450" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async" fetchpriority="auto">
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-semibold text-white mb-2">Real-Time Loss Tracking</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Watch convergence happen live. Compare training and validation loss across multiple runs with zero lag.
+          </p>
+        </div>
+      </div>
+
+      <div class="group relative bg-slate-950 border border-slate-800 rounded-2xl overflow-hidden hover:border-indigo-500/50 transition-colors">
+        <div class="aspect-[4/3] overflow-hidden bg-slate-900">
+           <img data-ai="generate" data-slot="feature-gpu-heatmap" data-prompt="Heatmap visualization of GPU cluster utilization, grid of squares ranging from green to red, dark background, server monitoring interface" data-ar="4:3" src="https://cdn.ailandingpage.ai/landingpage_io/user-generate/5fc4cace-893f-4aa1-b6bf-3cca25c977b7/5fc4cace-893f-4aa1-b6bf-3cca25c977b7/features/feature-gpu-heatmap-378c3c64601f4cc98c4ed601788a01cd.png" alt="GPU Utilization Heatmaps" width="600" height="450" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async" fetchpriority="auto">
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-semibold text-white mb-2">GPU Cluster Heatmaps</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Identify bottlenecks instantly. Visualize memory usage and compute saturation across thousands of GPUs.
+          </p>
+        </div>
+      </div>
+
+      <div class="group relative bg-slate-950 border border-slate-800 rounded-2xl overflow-hidden hover:border-indigo-500/50 transition-colors">
+        <div class="aspect-[4/3] overflow-hidden bg-slate-900">
+           <img data-ai="generate" data-slot="feature-distributed-nodes" data-prompt="Network topology graph showing distributed computing nodes connected, glowing edges, 3D visualization of server infrastructure, dark cybernetic style" data-ar="4:3" src="https://cdn.ailandingpage.ai/landingpage_io/user-generate/5fc4cace-893f-4aa1-b6bf-3cca25c977b7/5fc4cace-893f-4aa1-b6bf-3cca25c977b7/features/feature-distributed-nodes-896bdf88e86e442c92ba22298dfc75e4.png" alt="Distributed Node Health" width="600" height="450" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async" fetchpriority="auto">
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-semibold text-white mb-2">Distributed Node Health</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Monitor the heartbeat of your infrastructure. Detect stragglers and failed nodes before they ruin a checkpoint.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section><section class="py-24 bg-white overflow-hidden">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <h2 class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl mb-6">
+          See Inside the Black Box
+        </h2>
+        <p class="text-lg text-gray-600 mb-8">
+          Stop guessing why your loss spiked. Our interactive engine allows you to pause, rewind, and drill down into specific training epochs with millisecond precision. Visualize gradients, weights, and activations in real-time.
+        </p>
+        <ul class="space-y-4">
+          <li class="flex items-start">
+            <svg class="h-6 w-6 text-indigo-600 mt-1 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+            </svg>
+            <div>
+              <h3 class="font-semibold text-gray-900">Epoch-Level Granularity</h3>
+              <p class="text-gray-500">Isolate specific training steps to identify vanishing gradients or exploding loss instantly.</p>
+            </div>
+          </li>
+          <li class="flex items-start">
+            <svg class="h-6 w-6 text-indigo-600 mt-1 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
+            </svg>
+            <div>
+              <h3 class="font-semibold text-gray-900">Multi-Dimensional Projections</h3>
+              <p class="text-gray-500">Project high-dimensional latent spaces into 2D or 3D interactive plots using t-SNE or UMAP.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="relative">
+        <div class="absolute -inset-4 bg-indigo-100 rounded-xl blur-lg opacity-50"></div>
+        <img data-ai="generate" data-slot="interactive-viz-demo" data-prompt="A sophisticated dark-mode data dashboard interface displaying a 3D interactive loss landscape graph, with a sidebar for epoch selection and real-time metric sliders. High-tech, clean UI." data-ar="4:3" src="https://cdn.ailandingpage.ai/landingpage_io/user-generate/5fc4cace-893f-4aa1-b6bf-3cca25c977b7/5fc4cace-893f-4aa1-b6bf-3cca25c977b7/visualization/interactive-viz-demo-ce5f15ab44ce49ae85088b6157db7368.png" alt="Interactive Training Dashboard" width="1200" height="900" class="relative w-full rounded-2xl shadow-2xl border border-gray-200" loading="lazy" decoding="async" fetchpriority="auto">
+      </div>
+    </div>
+  </div>
+</section><section class="py-24 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <h2 class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl mb-4">
+      Works With Your Stack
+    </h2>
+    <p class="text-lg text-gray-600 max-w-2xl mx-auto mb-12">
+      Seamlessly integrate Sentient Data into your existing ML pipeline. Whether you are researching with PyTorch, deploying with TensorFlow, or experimenting with JAX, we have you covered.
+    </p>
+    
+    <div class="relative max-w-4xl mx-auto">
+      <img data-ai="generate" data-slot="framework-logos" data-prompt="A sleek, modern composition showing the logos of PyTorch, TensorFlow, and JAX connected by glowing data streams to a central hub representing Sentient Data. Minimalist, tech-focused style." data-ar="16:9" src="https://cdn.ailandingpage.ai/landingpage_io/user-generate/5fc4cace-893f-4aa1-b6bf-3cca25c977b7/5fc4cace-893f-4aa1-b6bf-3cca25c977b7/integrations/framework-logos-0e08357009bf424e8fc0c3de402f2d26.png" alt="Integration Ecosystem" width="1200" height="675" class="w-full rounded-2xl shadow-sm object-cover" loading="lazy" decoding="async" fetchpriority="auto">
+      
+      <div class="mt-12 grid grid-cols-2 gap-8 md:grid-cols-3">
+        <div class="flex items-center justify-center p-6 bg-white rounded-lg shadow-sm">
+          <span class="text-xl font-bold text-gray-800">PyTorch</span>
+        </div>
+        <div class="flex items-center justify-center p-6 bg-white rounded-lg shadow-sm">
+          <span class="text-xl font-bold text-gray-800">TensorFlow</span>
+        </div>
+        <div class="flex items-center justify-center p-6 bg-white rounded-lg shadow-sm">
+          <span class="text-xl font-bold text-gray-800">JAX</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section><section class="py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+        Trusted by ML Teams
+      </h2>
+      <p class="mt-4 text-lg text-gray-600">
+        See how leading data scientists are accelerating their model training workflows.
+      </p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <!-- Testimonial 1 -->
+      <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100">
+        <div class="flex items-center mb-4">
+          <div class="h-10 w-10 rounded-full bg-indigo-600 flex items-center justify-center text-white font-bold">
+            JD
+          </div>
+          <div class="ml-4">
+            <div class="font-semibold text-gray-900">Julia Davis</div>
+            <div class="text-sm text-gray-500">Lead ML Engineer</div>
+          </div>
+        </div>
+        <p class="text-gray-700 italic">
+          "The ability to visualize the loss landscape in real-time saved us weeks of debugging on our latest LLM training run. Sentient Data is indispensable."
+        </p>
+      </div>
+
+      <!-- Testimonial 2 -->
+      <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100">
+        <div class="flex items-center mb-4">
+          <div class="h-10 w-10 rounded-full bg-indigo-600 flex items-center justify-center text-white font-bold">
+            MK
+          </div>
+          <div class="ml-4">
+            <div class="font-semibold text-gray-900">Marcus Kim</div>
+            <div class="text-sm text-gray-500">Senior Data Scientist</div>
+          </div>
+        </div>
+        <p class="text-gray-700 italic">
+          "Finally, a dashboard that handles large-scale metrics without lagging. The JAX integration was plug-and-play for our research team."
+        </p>
+      </div>
+
+      <!-- Testimonial 3 -->
+      <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100">
+        <div class="flex items-center mb-4">
+          <div class="h-10 w-10 rounded-full bg-indigo-600 flex items-center justify-center text-white font-bold">
+            SR
+          </div>
+          <div class="ml-4">
+            <div class="font-semibold text-gray-900">Sarah Ross</div>
+            <div class="text-sm text-gray-500">AI Research Director</div>
+          </div>
+        </div>
+        <p class="text-gray-700 italic">
+          "We used to rely on static plots. Moving to Sentient Data's interactive epoch drill-downs has completely changed how we interpret model behavior."
+        </p>
+      </div>
+    </div>
+  </div>
+</section><section class="py-24 bg-slate-50" id="faq">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Technical FAQ</h2>
+      <p class="mt-4 text-lg text-slate-600">Common questions regarding security, infrastructure, and integration.</p>
+    </div>
+    
+    <div class="space-y-6">
+      <!-- Question 1 -->
+      <div class="bg-white rounded-xl p-6 shadow-sm border border-slate-200">
+        <h3 class="text-lg font-semibold text-slate-900">How do you handle data security and privacy?</h3>
+        <p class="mt-3 text-slate-600 leading-relaxed">
+          Security is our priority. Sentient Data is SOC 2 Type II compliant. All data is encrypted in transit (TLS 1.3) and at rest (AES-256). We offer granular Role-Based Access Control (RBAC) to ensure sensitive model metrics are only visible to authorized personnel.
+        </p>
+      </div>
+
+      <!-- Question 2 -->
+      <div class="bg-white rounded-xl p-6 shadow-sm border border-slate-200">
+        <h3 class="text-lg font-semibold text-slate-900">Can I deploy Sentient Data on-premise?</h3>
+        <p class="mt-3 text-slate-600 leading-relaxed">
+          Yes. For enterprise customers with strict data residency requirements, we provide Docker containers and Helm charts for deployment within your own VPC or air-gapped on-premise Kubernetes clusters. Your data never leaves your infrastructure.
+        </p>
+      </div>
+
+      <!-- Question 3 -->
+      <div class="bg-white rounded-xl p-6 shadow-sm border border-slate-200">
+        <h3 class="text-lg font-semibold text-slate-900">Is it scalable for large language model (LLM) training?</h3>
+        <p class="mt-3 text-slate-600 leading-relaxed">
+          Absolutely. Our backend is built on a high-performance distributed columnar database designed to ingest millions of metric points per second. We currently support clusters training models with over 500B parameters without UI latency.
+        </p>
+      </div>
+
+      <!-- Question 4 -->
+      <div class="bg-white rounded-xl p-6 shadow-sm border border-slate-200">
+        <h3 class="text-lg font-semibold text-slate-900">Which ML frameworks do you support?</h3>
+        <p class="mt-3 text-slate-600 leading-relaxed">
+          We offer native SDKs for PyTorch, TensorFlow, JAX, and Hugging Face Accelerate. Integration typically requires adding just two lines of code to your training loop.
+        </p>
+      </div>
+    </div>
+  </div>
+</section><section class="relative py-24 bg-slate-900 overflow-hidden" id="cta">
+  <!-- Background Effects -->
+  <div class="absolute inset-0 opacity-20">
+    <div class="absolute top-0 left-1/4 w-96 h-96 bg-indigo-600 rounded-full blur-3xl mix-blend-screen"></div>
+    <div class="absolute bottom-0 right-1/4 w-96 h-96 bg-blue-600 rounded-full blur-3xl mix-blend-screen"></div>
+  </div>
+
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <h2 class="text-3xl md:text-5xl font-bold text-white tracking-tight mb-6">
+      Stop training in the dark.
+    </h2>
+    <p class="text-xl text-slate-300 max-w-2xl mx-auto mb-10">
+      Gain complete observability into your model training pipeline today. Debug faster, optimize GPU usage, and ship better models with Sentient Data.
+    </p>
+    
+    <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+      <a href="#" class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 text-base font-semibold text-slate-900 bg-white rounded-lg hover:bg-slate-100 transition-all shadow-[0_0_20px_rgba(255,255,255,0.3)] hover:shadow-[0_0_30px_rgba(255,255,255,0.5)]">
+        Start Free Trial
+      </a>
+      <a href="#" class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 text-base font-semibold text-white border border-slate-600 rounded-lg hover:bg-slate-800 transition-colors">
+        Request Enterprise Demo
+      </a>
+    </div>
+    
+    <p class="mt-8 text-sm text-slate-500">
+      14-day free trial • SOC 2 Compliant • No credit card required
+    </p>
+  </div>
+</section></main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 border-t border-slate-800 pt-16 pb-8">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8 mb-12">
+                <div class="col-span-2 lg:col-span-2">
+                    <div class="flex items-center gap-2 mb-4">
+                        <i data-lucide="activity" class="h-6 w-6 text-brand-500"></i>
+                        <span class="text-xl font-bold text-white">Sentient Data</span>
+                    </div>
+                    <p class="text-slate-400 text-sm mb-6 max-w-xs">
+                        The observability platform for the next generation of AI models. Track, visualize, and optimize training at scale.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                            <span class="sr-only">Twitter</span>
+                            <i data-lucide="twitter" class="h-5 w-5"></i>
+                        </a>
+                        <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                            <span class="sr-only">GitHub</span>
+                            <i data-lucide="github" class="h-5 w-5"></i>
+                        </a>
+                        <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                            <span class="sr-only">LinkedIn</span>
+                            <i data-lucide="linkedin" class="h-5 w-5"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-sm font-semibold text-white tracking-wider uppercase mb-4">Product</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-sm text-slate-400 hover:text-brand-400 transition-colors">Features</a></li>
+                        <li><a href="#" class="text-sm text-slate-400 hover:text-brand-400 transition-colors">Integrations</a></li>
+                        <li><a href="#" class="text-sm text-slate-400 hover:text-brand-400 transition-colors">Pricing</a></li>
+                        <li><a href="#" class="text-sm text-slate-400 hover:text-brand-400 transition-colors">Changelog</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-sm font-semibold text-white tracking-wider uppercase mb-4">Resources</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-sm text-slate-400 hover:text-brand-400 transition-colors">Documentation</a></li>
+                        <li><a href="#" class="text-sm text-slate-400 hover:text-brand-400 transition-colors">API Reference</a></li>
+                        <li><a href="#" class="text-sm text-slate-400 hover:text-brand-400 transition-colors">Community</a></li>
+                        <li><a href="#" class="text-sm text-slate-400 hover:text-brand-400 transition-colors">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-sm font-semibold text-white tracking-wider uppercase mb-4">Company</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-sm text-slate-400 hover:text-brand-400 transition-colors">About</a></li>
+                        <li><a href="#" class="text-sm text-slate-400 hover:text-brand-400 transition-colors">Careers</a></li>
+                        <li><a href="#" class="text-sm text-slate-400 hover:text-brand-400 transition-colors">Legal</a></li>
+                        <li><a href="#" class="text-sm text-slate-400 hover:text-brand-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-slate-500">
+                    © 2023 Sentient Data Inc. All rights reserved.
+                </p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-sm text-slate-500 hover:text-white">Privacy Policy</a>
+                    <a href="#" class="text-sm text-slate-500 hover:text-white">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+</body></html>
